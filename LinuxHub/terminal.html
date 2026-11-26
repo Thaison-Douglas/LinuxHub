@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-bs-theme="dark">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terminal | LinuxHub</title><meta name="description" content="LinuxHub — guia sobre distribuições Linux, ambientes gráficos e terminal.">
+<link rel="icon" type="image/svg+xml" href="assets/img/brand.svg">
+<link rel="stylesheet" href="assets/css/bootstrap.min.css"><link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top site-nav" aria-label="Navegação principal">
+<div class="container"><a class="navbar-brand d-flex align-items-center gap-2" href="index.html"><img src="assets/img/brand.svg" width="34" height="34" alt=""><span>Linux<span class="accent">Hub</span></span></a><button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Abrir menu"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="mainNav">
+<ul class="navbar-nav ms-auto gap-lg-2"><li class="nav-item"><a class="nav-link"  href="index.html">Início</a></li><li class="nav-item"><a class="nav-link"  href="distros.html">Distribuições</a></li><li class="nav-item"><a class="nav-link"  href="desktops.html">Ambiente Gráfico</a></li><li class="nav-item"><a class="nav-link active" aria-current="page" href="terminal.html">Terminal</a></li>
+</ul>
+</div>
+</div>
+</nav>
+<main id="conteudo" class="flex-grow-1">
+<header class="page-head">
+<div class="container"><span class="eyebrow">03 / Linha de comando</span>
+<h1>Terminal</h1>
+<p class="lead muted mb-0">Aprenda a usar o terminal Linux.</p>
+</div>
+</header>
+<section class="content-section">
+<div class="container">
+<div class="row g-4 align-items-center">
+<div class="col-lg-6">
+<h2>O que é o terminal?</h2>
+<p class="muted">O terminal é uma interface de texto que permite interagir com o sistema por meio de comandos executados pelo shell, como Bash ou Zsh. Ele pode ser usado para navegar por pastas, consultar informações e administrar aplicações.</p>
+<p class="muted">Os exemplos abaixo são comandos básicos. Os botões apenas copiam o texto, não executam nada no seu computador.</p>
+</div>
+<div class="col-lg-6">
+<div class="terminal-window">
+<div class="terminal-bar"><span></span><span></span><span></span><small>Exemplo de sessão</small>
+</div>
+<div class="terminal-content"><b>usuario@linux</b>:~$ pwd<br><span class="term-out">/home/usuario</span><br><b>usuario@linux</b>:~$ ls<br><span class="term-out">Documentos  Downloads  Imagens</span><br><b>usuario@linux</b>:~$ <span class="cursor">▌</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="content-section pt-0">
+<div class="container">
+<div class="section-title">
+<h2>Comandos básicos</h2>
+<p class="muted">Experimente em uma pasta de teste e leia a descrição de cada comando.</p>
+</div>
+<div class="table-responsive table-wrap">
+<table class="table align-middle mb-0">
+<thead>
+<tr><th scope="col">Comando</th><th scope="col">Função</th><th scope="col">Copiar</th>
+</tr>
+</thead>
+<tbody>
+<tr><td><code>pwd</code></td><td>Exibe o caminho do diretório atual.</td><td><button class="btn btn-sm btn-outline-accent copy-btn" type="button" data-copy="pwd" aria-label="Copiar pwd">Copiar</button></td>
+</tr>
+<tr><td><code>ls</code></td><td>Lista os arquivos e diretórios.</td><td><button class="btn btn-sm btn-outline-accent copy-btn" type="button" data-copy="ls" aria-label="Copiar ls">Copiar</button></td>
+</tr>
+<tr><td><code>ls -la</code></td><td>Lista arquivos com detalhes, incluindo os ocultos.</td><td><button class="btn btn-sm btn-outline-accent copy-btn" type="button" data-copy="ls -la" aria-label="Copiar ls -la">Copiar</button></td>
+</tr>
+<tr><td><code>cd Documentos</code></td><td>Entra na pasta Documentos, se ela existir.</td><td><button class="btn btn-sm btn-outline-accent copy-btn" type="button" data-copy="cd Documentos" aria-label="Copiar cd Documentos">Copiar</button></td>
+</tr>
+<tr><td><code>cd ..</code></td><td>Volta um nível na estrutura de diretórios.</td><td><button class="btn btn-sm btn-outline-accent copy-btn" type="button" data-copy="cd .." aria-label="Copiar cd ..">Copiar</button></td>
+</tr>
+<tr><td><code>mkdir exemplo</code></td><td>Cria uma pasta chamada exemplo.</td><td><button class="btn btn-sm btn-outline-accent copy-btn" type="button" data-copy="mkdir exemplo" aria-label="Copiar mkdir exemplo">Copiar</button></td>
+</tr>
+<tr><td><code>touch exemplo.txt</code></td><td>Cria um arquivo vazio, se ele ainda não existir.</td><td><button class="btn btn-sm btn-outline-accent copy-btn" type="button" data-copy="touch exemplo.txt" aria-label="Copiar touch exemplo.txt">Copiar</button></td>
+</tr>
+<tr><td><code>cat exemplo.txt</code></td><td>Mostra o conteúdo do arquivo.</td><td><button class="btn btn-sm btn-outline-accent copy-btn" type="button" data-copy="cat exemplo.txt" aria-label="Copiar cat exemplo.txt">Copiar</button></td>
+</tr>
+<tr><td><code>clear</code></td><td>Limpa a área de exibição do terminal.</td><td><button class="btn btn-sm btn-outline-accent copy-btn" type="button" data-copy="clear" aria-label="Copiar clear">Copiar</button></td>
+</tr>
+<tr><td><code>man ls</code></td><td>Abre o manual do comando ls; pressione q para sair.</td><td><button class="btn btn-sm btn-outline-accent copy-btn" type="button" data-copy="man ls" aria-label="Copiar man ls">Copiar</button></td>
+</tr>
+<tr><td><code>uname -r</code></td><td>Exibe a versão do kernel Linux.</td><td><button class="btn btn-sm btn-outline-accent copy-btn" type="button" data-copy="uname -r" aria-label="Copiar uname -r">Copiar</button></td>
+</tr>
+<tr><td><code>free -h</code></td><td>Exibe informações sobre a memória.</td><td><button class="btn btn-sm btn-outline-accent copy-btn" type="button" data-copy="free -h" aria-label="Copiar free -h">Copiar</button></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p id="copy-status" role="status" class="small muted mt-2">
+</p>
+</div>
+</section>
+<section class="content-section pt-0">
+<div class="container">
+<div class="intro-panel">
+<h2 class="h4">Gerenciadores de pacotes</h2>
+<p class="muted">APT e DNF são ferramentas de gerenciamento de software. Para entender as diferenças entre eles e os formatos DEB e RPM, visite a página de distribuições.</p><a class="btn btn-outline-accent" href="distros.html#comparacao">Ver comparação →</a>
+</div>
+</div>
+</section>
+</main>
+<footer class="site-footer mt-auto">
+<div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+<div><a class="footer-brand" href="index.html">Linux<span class="accent">Hub</span></a><small class="d-block muted">Projeto educacional sobre Linux e software livre.</small>
+</div>
+<div class="d-flex gap-3 flex-wrap"><a href="distros.html">Distribuições</a><a href="desktops.html">Ambientes</a><a href="terminal.html">Terminal</a>
+</div>
+</div>
+</footer>
+<script src="assets/js/bootstrap.bundle.min.js">
+</script>
+<script src="assets/js/main.js">
+</script>
+</body></html>
